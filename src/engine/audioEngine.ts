@@ -609,7 +609,11 @@ export class HorrorAudioEngine {
   }
 
   private fetchRawNeuralAudio(role: 'player' | 'chudail', text: string): Promise<ArrayBuffer | null> {
-    if (typeof window === 'undefined' || typeof fetch !== 'function') {
+    if (
+      import.meta.env.MODE === 'itch' ||
+      typeof window === 'undefined' ||
+      typeof fetch !== 'function'
+    ) {
       return Promise.resolve(null);
     }
     const cleanText = text.replace(/[“”"']/g, '').replace(/\s+/g, ' ').trim();

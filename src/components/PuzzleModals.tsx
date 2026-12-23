@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { FLOOR_NAMES, ROOMS } from '../data/buildingLayout';
 import { INVENTORY_ITEMS, LORE_NOTES } from '../data/loreAndItems';
 import { MISSIONS } from '../data/missions';
+import { publicAsset } from '../publicAsset';
 import {
   FloorId,
   GraphicsQuality,
@@ -503,7 +504,7 @@ export const PuzzleModals: React.FC<PuzzleModalsProps> = ({
           <div className="relative z-10 w-full h-full flex items-center justify-center overflow-hidden">
             <div className="w-full h-full max-w-2xl flex items-center justify-center animate-jumpscare-shake">
               <img
-                src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                 alt="काउंटर वाली चुड़ैल का डरावना हमला"
                 referrerPolicy="no-referrer"
                 className="w-[88vh] h-[88vh] max-w-none object-cover object-[50%_14%] rounded-full shadow-[0_0_120px_rgba(220,38,38,0.95)] animate-jumpscare-lunge"
@@ -519,7 +520,7 @@ export const PuzzleModals: React.FC<PuzzleModalsProps> = ({
           <div className="relative z-10 max-w-md w-full bg-zinc-950/95 border-2 border-red-800/90 rounded-xl p-5 sm:p-6 text-center space-y-4 shadow-[0_0_60px_rgba(185,28,28,0.55)]">
             <div className="w-32 h-36 mx-auto rounded-lg overflow-hidden border-2 border-red-700 bg-black animate-jumpscare-shake">
               <img
-                src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                 alt="काउंटर वाली चुड़ैल"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-[50%_14%] contrast-125"
@@ -1129,7 +1130,7 @@ export const PuzzleModals: React.FC<PuzzleModalsProps> = ({
           <div className="flex items-center gap-3.5 bg-zinc-950 text-zinc-100 border border-red-900/60 rounded-lg p-3">
             <div className="w-16 h-20 rounded-md overflow-hidden border border-red-800/70 shrink-0 bg-black">
               <img
-                src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                 alt="कविता (काउंटर पर खड़ी महिला)"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-[50%_14%]"
@@ -1371,7 +1372,7 @@ export const PuzzleModals: React.FC<PuzzleModalsProps> = ({
                 <p className="text-xs text-red-400 font-semibold">डरावना सपना · रात का अंधेरा</p>
                 <div className="w-36 h-44 mx-auto rounded-lg overflow-hidden border-2 border-red-800/80 bg-black relative">
                   <img
-                    src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                    src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                     alt="सपने में काउंटर वाली लड़की की परछाई"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-[50%_14%] brightness-75 contrast-125"
@@ -1540,7 +1541,7 @@ export const PuzzleModals: React.FC<PuzzleModalsProps> = ({
           <div className="flex items-center gap-3.5 bg-zinc-900/90 border border-red-900/50 rounded-lg p-3">
             <div className="w-16 h-20 rounded-md overflow-hidden border border-red-800/80 shrink-0 bg-black">
               <img
-                src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                 alt="काउंटर वाली लड़की (कविता)"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-[50%_14%]"

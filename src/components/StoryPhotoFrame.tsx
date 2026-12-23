@@ -1,11 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { publicAsset } from '../publicAsset';
 
 interface StoryPhotoFrameProps {
   sceneIndex: number;
 }
 
-const COUNTER_WOMAN_PHOTO =
-  '/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png';
+const COUNTER_WOMAN_PHOTO = publicAsset(
+  'assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png'
+);
 
 function drawPaintedScene(canvas: HTMLCanvasElement, sceneIndex: number): void {
   const ctx = canvas.getContext('2d');

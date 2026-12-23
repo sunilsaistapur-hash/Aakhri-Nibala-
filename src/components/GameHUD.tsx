@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { MISSIONS } from '../data/missions';
 import { CCTV_CAMERAS } from '../engine/GameEngine';
+import { publicAsset } from '../publicAsset';
 import { FloorId, HUDState } from '../types/game';
 
 interface GameHUDProps {
@@ -151,7 +152,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
             {hud.subtitle.speaker.includes('कविता') && (
               <div className="w-9 h-10 rounded-md overflow-hidden border border-red-800/80 shrink-0 bg-black">
                 <img
-                  src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                  src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                   alt="कविता"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-[50%_14%]"
@@ -414,7 +415,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
             {(hud.subtitle.speaker.includes('कविता') || hud.subtitle.speaker.includes('चुड़ैल')) && (
               <div className="w-8 h-9 sm:w-10 sm:h-11 rounded overflow-hidden border border-red-800/80 shrink-0 bg-black">
                 <img
-                  src="/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png"
+                  src={publicAsset('assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png')}
                   alt="कविता"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-[50%_14%]"
