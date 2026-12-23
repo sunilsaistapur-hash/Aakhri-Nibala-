@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { publicAsset } from '../publicAsset';
 
 export interface KavitaModelRig {
   root: THREE.Group;
@@ -16,8 +17,9 @@ export interface KavitaModelRig {
   updateAnimation: (dt: number, speed: number, chasing: boolean, time: number) => void;
 }
 
-const COUNTER_WOMAN_PHOTO_URL =
-  '/assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png';
+const COUNTER_WOMAN_PHOTO_URL = publicAsset(
+  'assets/aistudio/file_00000000f7fc82119210b918dbfab209_7b28c7b7.png'
+);
 
 function createBloodSoakedLehengaTexture(): THREE.CanvasTexture {
   const canvas = document.createElement('canvas');

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CheckCircle2, Download, Share, Smartphone, WifiOff } from 'lucide-react';
 import { useOnlineStatus, usePWAInstall } from '../hooks/usePWAInstall';
+import { publicAsset } from '../publicAsset';
 
 /**
  * Shown on the published website when opened inside a mobile/desktop browser
@@ -34,7 +35,7 @@ export const MobileInstallGate: React.FC = () => {
 
       <div className="relative z-10 max-w-md w-full bg-zinc-950/95 border border-red-900/70 rounded-2xl p-6 shadow-2xl text-center">
         <img
-          src="/pwa-192x192.png"
+          src={publicAsset('pwa-192x192.png')}
           alt="आखिरी निवाला"
           className="w-20 h-20 rounded-2xl mx-auto border border-amber-600/60 shadow-lg"
         />

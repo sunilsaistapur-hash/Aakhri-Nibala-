@@ -100,7 +100,8 @@ export default function App() {
 
   const { isInstalled, isDevPreview } = usePWAInstall();
   const { isPortraitViewport } = useLandscapeLock();
-  const isWebLocked = !isDevPreview && !isInstalled;
+  const isItchBuild = import.meta.env.MODE === 'itch';
+  const isWebLocked = !isItchBuild && !isDevPreview && !isInstalled;
 
   const [screen, setScreen] = useState<'menu' | 'playing'>('playing');
   const [sessionNonce, setSessionNonce] = useState(0);
